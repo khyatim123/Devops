@@ -1,0 +1,125 @@
+{
+  "application": "Student Registration Form",
+  "testCases": [
+    {
+      "testCaseId": "TC001",
+      "description": "Verify successful registration with valid inputs",
+      "input": {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "mobile": "9876543210",
+        "branch": "CSE",
+        "password": "John@123"
+      },
+      "expectedResult": "Student Registered Successfully!"
+    },
+    {
+      "testCaseId": "TC002",
+      "description": "Verify registration fails when Name is empty",
+      "input": {
+        "name": "",
+        "email": "john@example.com",
+        "mobile": "9876543210",
+        "branch": "CSE",
+        "password": "John@123"
+      },
+      "expectedResult": "Please fill all the fields."
+    },
+    {
+      "testCaseId": "TC003",
+      "description": "Verify registration fails when Email is empty",
+      "input": {
+        "name": "John Doe",
+        "email": "",
+        "mobile": "9876543210",
+        "branch": "CSE",
+        "password": "John@123"
+      },
+      "expectedResult": "Please fill all the fields."
+    },
+    {
+      "testCaseId": "TC004",
+      "description": "Verify registration fails when Mobile Number is empty",
+      "input": {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "mobile": "",
+        "branch": "CSE",
+        "password": "John@123"
+      },
+      "expectedResult": "Please fill all the fields."
+    },
+    {
+      "testCaseId": "TC005",
+      "description": "Verify registration fails when Branch is not selected",
+      "input": {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "mobile": "9876543210",
+        "branch": "",
+        "password": "John@123"
+      },
+      "expectedResult": "Please fill all the fields."
+    },
+    {
+      "testCaseId": "TC006",
+      "description": "Verify registration fails when Password is empty",
+      "input": {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "mobile": "9876543210",
+        "branch": "CSE",
+        "password": ""
+      },
+      "expectedResult": "Please fill all the fields."
+    },
+    {
+      "testCaseId": "TC007",
+      "description": "Verify Mobile Number accepts exactly 10 digits",
+      "input": {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "mobile": "9876543210",
+        "branch": "IT",
+        "password": "John@123"
+      },
+      "expectedResult": "Student Registered Successfully!"
+    },
+    {
+      "testCaseId": "TC008",
+      "description": "Verify Mobile Number with less than 10 digits",
+      "input": {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "mobile": "98765432",
+        "branch": "ECE",
+        "password": "John@123"
+      },
+      "expectedResult": "Mobile number must be 10 digits."
+    },
+    {
+      "testCaseId": "TC009",
+      "description": "Verify Mobile Number with alphabets",
+      "input": {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "mobile": "98AB543210",
+        "branch": "EEE",
+        "password": "John@123"
+      },
+      "expectedResult": "Mobile number must be 10 digits."
+    },
+    {
+      "testCaseId": "TC010",
+      "description": "Verify Email format validation",
+      "input": {
+        "name": "John Doe",
+        "email": "johnexample.com",
+        "mobile": "9876543210",
+        "branch": "Mechanical",
+        "password": "John@123"
+      },
+      "expectedResult": "Please enter a valid email address."
+    }
+  ]
+}
